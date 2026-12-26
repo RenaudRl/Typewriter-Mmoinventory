@@ -26,7 +26,7 @@ Only MMOItems are recognised. The fact reads 0 when MMOInventory is not installe
 
 ## 📋 Requirements
 
-- **Typewriter** `0.9.0-beta-177` and its **Quest** extension
+- **Typewriter** `0.9.0-beta-178` and its **Quest** extension
 - **Paper** (no Folia support is promised)
 - **MMOInventory**, **MMOItems** and MythicLib on the server (built against MythicLib `1.6.2` and MMOItems `6.9.2`)
 
